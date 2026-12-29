@@ -5,7 +5,12 @@ cd "$(dirname "$0")"
 npm run build
 touch dist/.nojekyll
 rm -f dist/media/placeholders/sample-ebook.pdf dist/media/placeholders/ebook-*.svg
-tree=$(GIT_INDEX_FILE=.git/deploy-index bash -c 'rm -f .git/deploy-index; git --work-tree=dist add -A -f . && git write-tree')
+root=$PWD
+export GIT_DIR="$root/.git" GIT_INDEX_FILE="$root/.git/deploy-index"
+rm -f "$GIT_INDEX_FILE"
+(cd dist && git --work-tree=. add -A -f .)
+tree=$(git write-tree)
+rm -f "$GIT_INDEX_FILE"; unset GIT_INDEX_FILE
 parent=$(git rev-parse -q --verify gh-pages || true)
 commit=$(git commit-tree "$tree" ${parent:+-p $parent} -m "Publish site")
 git update-ref refs/heads/gh-pages "$commit"
