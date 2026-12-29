@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 580">
+  <rect width="420" height="580" fill="#240303"/>
+  <rect x="0" y="0" width="26" height="580" fill="#140101"/>
+  <rect x="58" y="68" width="310" height="440" rx="8" fill="#fbf0dc" opacity="0.08"/>
+  <text x="220" y="185" font-family="serif" font-size="34" fill="#fbf0dc" text-anchor="middle">AI CREATOR</text>
+  <text x="220" y="230" font-family="serif" font-size="34" fill="#fbf0dc" text-anchor="middle">PLAYBOOK</text>
+  <line x1="120" y1="270" x2="320" y2="270" stroke="#fbf0dc" stroke-width="2" opacity="0.5"/>
+  <text x="220" y="470" font-family="monospace" font-size="14" fill="#fbf0dc" text-anchor="middle" opacity="0.7">MATUTE MOLUA FRITZ</text>
+</svg>

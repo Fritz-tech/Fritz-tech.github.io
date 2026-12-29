@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#18181b"/>
+  <rect x="48" y="48" width="704" height="424" rx="16" fill="#27272a" stroke="#fbf0dc" stroke-opacity="0.2"/>
+  <rect x="88" y="100" width="280" height="28" rx="8" fill="#fbf0dc" opacity="0.8"/>
+  <rect x="88" y="150" width="460" height="14" rx="7" fill="#fbf0dc" opacity="0.35"/>
+  <rect x="88" y="180" width="380" height="14" rx="7" fill="#fbf0dc" opacity="0.25"/>
+  <rect x="88" y="240" width="200" height="170" rx="12" fill="#240303"/>
+  <rect x="312" y="240" width="200" height="170" rx="12" fill="#3f3f46"/>
+  <rect x="536" y="240" width="176" height="170" rx="12" fill="#fbf0dc" opacity="0.15"/>
+  <text x="400" y="492" font-family="monospace" font-size="14" fill="#fbf0dc" text-anchor="middle" opacity="0.55">PROJECT SCREENSHOT PLACEHOLDER</text>
+</svg>
