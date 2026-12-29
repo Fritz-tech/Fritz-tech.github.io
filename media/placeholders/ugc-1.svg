@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 800">
+  <defs>
+    <linearGradient id="u1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e1818"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+  </defs>
+  <rect width="450" height="800" fill="url(#u1)"/>
+  <text x="225" y="140" font-family="monospace" font-size="18" fill="#fbf0dc" text-anchor="middle" opacity="0.7">VERTICAL 9:16 UGC</text>
+  <text x="225" y="690" font-family="serif" font-size="30" fill="#fbf0dc" text-anchor="middle">Placeholder Ad</text>
+</svg>
